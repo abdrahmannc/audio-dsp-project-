@@ -38,6 +38,12 @@ xB = sin(2*pi*8000*t);   % Class B (8 kHz)
 xC = sin(2*pi*15000*t);  % Class C (15 kHz)
 ```
 
+### Audio Samples
+
+| Class A – 2 kHz | Class B – 8 kHz | Class C – 15 kHz |
+|:-:|:-:|:-:|
+| [▶ Play classA.wav](signals/classA.wav) | [▶ Play classB.wav](signals/classB.wav) | [▶ Play classC.wav](signals/classC.wav) |
+
 The classification is based on frequency ranges:
 
 - Class A: F < 5 kHz
