@@ -61,7 +61,7 @@ for i = 1:length(files)
     close;
 
     % =========================
-    % FFT (FIXED)
+    % FFT 
     % =========================
     figure('Visible','off');
 
@@ -112,7 +112,7 @@ figure;
 scatter(all_features(:,1), all_features(:,2), 100, 'filled');
 grid on;
 
-xlabel('RMS');
+xlabel('RMS Root Mean Square');
 ylabel('Spectral Centroid');
 title('Audio Feature Space');
 
